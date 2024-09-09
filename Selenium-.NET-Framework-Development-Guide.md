@@ -1,7 +1,9 @@
+<img src="https://github.com/user-attachments/assets/3de0636d-322a-4ad1-a0c7-8f674d35a7c8" alt="Description of image" style="float: right; margin: 0 0 10px 10px;" width="300">
+
 - [Framework Development Guide for Selenium C#](#framework-development-guide-for-selenium-c)
   - [1. Introduction](#1-introduction)
   - [2. Concepts and Comparisons](#2-concepts-and-comparisons)
-      - [**OOP, OOD, and CLEAN Architecture Principles**](#oop-ood-and-clean-architecture-principles)
+      - [OOP, OOD, and CLEAN Architecture Principles](#oop-ood-and-clean-architecture-principles)
       - [Comparison Table for OOP, OOD, and CLEAN Architecture](#comparison-table-for-oop-ood-and-clean-architecture)
   - [| CLEAN         | Separation of Concerns, Dependency Inversion | Highly Modular and Testable Code | Overall framework architecture |](#-clean----------separation-of-concerns-dependency-inversion--highly-modular-and-testable-code--overall-framework-architecture-)
       - [Layered Architecture \& CLEAN Principles](#layered-architecture--clean-principles)
@@ -727,7 +729,7 @@ public class LoginUseCase : ILoginUseCase
     }
 }
 ```
-
+![mermaid-diagram-2024-09-09-070100](https://github.com/user-attachments/assets/2ae13f3e-9f67-4c93-802c-b2ae15c7d02a)
 This Use Case example demonstrates how to combine business logic (user verification) with UI interactions (login page) while adhering to the Dependency Inversion principle. The `IUserRepository` interface allows for easy substitution of different data sources (e.g., SQL, Cosmos DB, or MongoDB) without changing the Use Case implementation.
 
 ## 12. Conclusion
