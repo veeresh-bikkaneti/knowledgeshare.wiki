@@ -688,8 +688,6 @@ To adhere to CLEAN Architecture principles:
 3. **Interface Adapters**: Create interfaces for repositories and API clients in the Interfaces folder.
 4. **Frameworks and Drivers**: Keep external framework interactions (Selenium, databases, APIs) in separate helper classes.
 
-## 11. Best Practices and CLEAN Architecture
-
 To adhere to CLEAN Architecture principles:
 
 1. **Entities**: Define core business objects (e.g., User, Product) in the Models folder.
