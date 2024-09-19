@@ -10,5 +10,5 @@ Welcome to the comprehensive guide for developing Selenium tests using .NET! Whe
 - [The Software Testing Pyramid](https://github.com/veeresh-bikkaneti/knowledgeshare/wiki/The-Software-Testing-Pyramid)
 - [Mock Vs Contract Testing](https://github.com/veeresh-bikkaneti/knowledgeshare/wiki/Mock-Vs-Contract-Testing)
 - [Comprehensive Guide to Testing in SDLC](https://github.com/veeresh-bikkaneti/knowledgeshare/wiki/Comprehensive-Guide-to-Testing-in-SDLC)
-- [Comprehensive Guide to Testing in SDLC](https://github.com/veeresh-bikkaneti/knowledgeshare/wiki/Mastering-.NET-8.0-with-Playwright:-A-Comprehensive-Framework-Building-Guide)
+- [Mastering Playwright DotNet](https://github.com/veeresh-bikkaneti/knowledgeshare/wiki/Mastering-Playwright-DotNet)
 
