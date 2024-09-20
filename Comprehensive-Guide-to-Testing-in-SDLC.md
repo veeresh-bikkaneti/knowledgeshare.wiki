@@ -86,8 +86,6 @@
 
 ***
 
-## Mermaid Diagrams
-
 ### Requirement Analysis Phase
 ```mermaid
 sequenceDiagram
