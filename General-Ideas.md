@@ -1,44 +1,42 @@
 ```mermaid
 flowchart TD
     A[Start] --> B[Create Playwright Instance]
-    B --> C[Launch Chromium Browser]
-    C --> D[New Page]
-    D --> E[Go to URL]
-    E --> F[Take Screenshot]
-    F --> G[Launch Firefox Browser]
-    G --> H[Set Default Timeout]
-    H --> I[New Page]
-    I --> J[Go to URL]
-    J --> K[Expect Element Visible]
-    K --> L[End]
+    B --> C[Launch Browser]
+    C --> D[New Context]
+    D --> E[New Page]
+    E --> F[Go to URL]
+    F --> G[Take Screenshot]
+    G --> H[Close Browser]
+    H --> I[End]
 
     subgraph ServiceInterception
-        D --> M[Route]
+        E --> J[Route]
     end
 
     subgraph ScreenRecording
-        D --> N[Start Screencast]
+        E --> K[Start Screencast]
     end
 
     subgraph XHRHandling
-        D --> O[Wait for Response]
+        E --> L[Wait for Response]
     end
 
     subgraph HARRecording
-        D --> P[Start HAR]
+        E --> M[Start HAR]
     end
 
     subgraph Screenshots
-        D --> Q[Take Screenshot]
+        E --> N[Take Screenshot]
     end
 
     subgraph Tracing
-        D --> R[Start Tracing]
+        E --> O[Start Tracing]
     end
 
     subgraph DynamicWaits
-        D --> S[Wait for Selector]
+        E --> P[Wait for Selector]
     end
+
 ```
 
 
