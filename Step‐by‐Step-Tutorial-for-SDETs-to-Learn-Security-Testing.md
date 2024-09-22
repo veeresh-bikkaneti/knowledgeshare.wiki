@@ -83,7 +83,7 @@ graph TD
     J --> K[Maintenance]
     K --> L[Continuous Scanning]
 ```
-
+***
 ```mermaid
 graph TD
     A[Start] --> B[Requirement Analysis]
@@ -92,15 +92,15 @@ graph TD
     D --> E[Unit Testing]
     E --> F[Integration Testing]
     F --> G[System Testing]
-    G --> H[Security Testing]
-    H --> I[User Acceptance Testing]
-    I --> J[Deployment]
-    J --> K[Maintenance]
-    K --> L[End]
+    G --> H[User Acceptance Testing]
+    H --> I[Deployment]
+    I --> J[Maintenance]
+    J --> K[End]
 
-    H --> M[Penetration Testing]
-    H --> N[Vulnerability Scanning]
-    H --> O[Security Code Review]
+    G --> L[Security Testing]
+    L --> M[Penetration Testing]
+    L --> N[Vulnerability Scanning]
+    L --> O[Security Code Review]
 ```
 
 ***
