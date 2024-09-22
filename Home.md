@@ -11,4 +11,6 @@ Welcome to the comprehensive guide for developing Selenium tests using .NET! Whe
 - [Mock Vs Contract Testing](https://github.com/veeresh-bikkaneti/knowledgeshare/wiki/Mock-Vs-Contract-Testing)
 - [Comprehensive Guide to Testing in SDLC](https://github.com/veeresh-bikkaneti/knowledgeshare/wiki/Comprehensive-Guide-to-Testing-in-SDLC)
 - [Mastering Playwright DotNet](https://github.com/veeresh-bikkaneti/knowledgeshare/wiki/Mastering-Playwright-DotNet)
+- [Handling HTML Encoded Strings in C# .NET 8.0 with Microsoft Playwright
+](https://github.com/veeresh-bikkaneti/knowledgeshare/wiki/Handling-HTML-Encoded-Strings-in-C%23-.NET-8.0-with-Microsoft-Playwright)
 
