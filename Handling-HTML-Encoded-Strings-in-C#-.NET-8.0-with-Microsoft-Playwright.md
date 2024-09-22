@@ -3,6 +3,8 @@
 #### Problem Statement
 When working with web applications, it's common to encounter HTML encoded text in the UI that needs to be decoded and processed. For example, you might have a list of product descriptions displayed on a webpage and a corresponding list of descriptions in a JSON file. The task is to decode these strings, remove any HTML tags, and compare them to ensure they match.
 
+#### [Learn more on HTML Encloded strings](https://www.geeksforgeeks.org/html-url-encoding/)
+
 #### Use Cases
 1. **Web Scraping**: Extracting and processing text from web pages.
 2. **Data Cleaning**: Removing HTML tags and decoding strings from various data sources.
