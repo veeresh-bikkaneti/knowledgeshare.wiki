@@ -13,4 +13,4 @@ Welcome to the comprehensive guide for developing Selenium tests using .NET! Whe
 - [Mastering Playwright DotNet](https://github.com/veeresh-bikkaneti/knowledgeshare/wiki/Mastering-Playwright-DotNet)
 - [Handling HTML Encoded Strings in C# .NET 8.0 with Microsoft Playwright
 ](https://github.com/veeresh-bikkaneti/knowledgeshare/wiki/Handling-HTML-Encoded-Strings-in-C%23-.NET-8.0-with-Microsoft-Playwright)
-- [Step‐by‐Step Tutorial for SDETs to Learn Security Testing](https://github.com/veeresh-bikkaneti/knowledgeshare/wiki/Step%E2%80%90by%E2%80%90Step-Tutorial-for-SDETs-to-Learn-Security-Testinghttps://github.com/veeresh-bikkaneti/knowledgeshare/wiki/Step%E2%80%90by%E2%80%90Step-Tutorial-for-SDETs-to-Learn-Security-Testing)
+- [Step‐by‐Step Tutorial for SDETs to Learn Security Testing](https://github.com/veeresh-bikkaneti/knowledgeshare/wiki/Step%E2%80%90by%E2%80%90Step-Tutorial-for-SDETs-to-Learn-Security-Testing)
