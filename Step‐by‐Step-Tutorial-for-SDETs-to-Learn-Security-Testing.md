@@ -66,7 +66,8 @@
 
 
 ***
-### Elaborating Testing phase in application development cycle
+### Application Development and Testing Cycle
+Below is a UML flowchart illustrating the application development and testing cycle, highlighting where security testing fits in:
 
 ```mermaid
 graph TD
@@ -81,6 +82,25 @@ graph TD
     I --> J[Deployment]
     J --> K[Maintenance]
     K --> L[Continuous Scanning]
+```
+
+```mermaid
+graph TD
+    A[Start] --> B[Requirement Analysis]
+    B --> C[Design]
+    C --> D[Development]
+    D --> E[Unit Testing]
+    E --> F[Integration Testing]
+    F --> G[System Testing]
+    G --> H[Security Testing]
+    H --> I[User Acceptance Testing]
+    I --> J[Deployment]
+    J --> K[Maintenance]
+    K --> L[End]
+
+    H --> M[Penetration Testing]
+    H --> N[Vulnerability Scanning]
+    H --> O[Security Code Review]
 ```
 
 ***
