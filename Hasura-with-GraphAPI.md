@@ -94,17 +94,16 @@ Would you like more details on any specific use case or how to set up these tool
 ²: [GraphQL Server with .NET (dotnet) | Backend Tutorial - Hasura](https://hasura.io/learn/graphql/backend-stack/languages/dotnet/)
 ³: [Hasura: Open-Source Real-Time GraphQL API Engine for Developers](https://byuroscope.com/hasura/)
 
-Source: Conversation with Copilot, 9/[2](https://hasura.io/blog/getting-started-with-hot-chocolate-dot-net-graphql-server-and-hasura-remote-schema)4/2024
-(1) Hasura: Open-Source Real-Time GraphQL API Engine for Developers. https://byuroscope.com/hasura/.
-(2) Getting Started with Hot Chocolate .NET GraphQL Server - Hasura. https://hasura.io/blog/getting-started-with-hot-chocolate-dot-net-graphql-server-and-hasura-remote-schema.
-(3) GraphQL Server with .NET (dotnet) | Backend Tutorial - Hasura. https://hasura.io/learn/graphql/backend-stack/languages/dotnet/.
-(4) Hasura use cases overview | Hasura GraphQL Docs. https://hasura.io/docs/[2](https://hasura.io/blog/getting-started-with-hot-chocolate-dot-net-graphql-server-and-hasura-remote-schema).0/getting-started/use-case/overview/.
-
-Source: Conversation with Copilot, 9/24/2024
-([1](https://www.codedaily.io/tutorials/Why-You-Should-Use-Hasura)) Why You Should Use Hasura - Code Daily. https://www.codedaily.io/tutorials/Why-You-Should-Use-Hasura.
-([2](https://www.restack.io/docs/hasura-knowledge-hasura-explained)) Hasura explained - Instant GraphQL APIs — Restack. https://www.restack.io/docs/hasura-knowledge-hasura-explained.
-([3](https://hasura.io/learn/graphql/hasura-v3/introduction/)) Course Introduction | Hasura v3 Tutorial. https://hasura.io/learn/graphql/hasura-v3/introduction/.
-(4) Hasura: Building Scalable and Real-Time Applications - An Extensive .... https://dev.to/sebiweise/hasura-building-scalable-and-real-time-applications-an-extensive-guide-7b5.
-(5) Prisma [2](https://www.restack.io/docs/hasura-knowledge-hasura-explained) vs Hasura vs something else? : r/graphql - Reddit. https://www.reddit.com/r/graphql/comments/nc7nh8/prisma_2_vs_hasura_vs_something_else/.
-(6) undefined. https://github.com/dosco/graphjin/wiki/Guide-to-GraphQL.
-(7) undefined. https://github.com/dosco/graphjin.
+Source: 
+* (https://hasura.io/blog/getting-started-with-hot-chocolate-dot-net-graphql-server-and-hasura-remote-schema)4/2024
+* Hasura: Open-Source Real-Time GraphQL API Engine for Developers. https://byuroscope.com/hasura/.
+* Getting Started with Hot Chocolate .NET GraphQL Server - Hasura. https://hasura.io/blog/getting-started-with-hot-chocolate-dot-net-graphql-server-and-hasura-remote-schema.
+* GraphQL Server with .NET (dotnet) | Backend Tutorial - Hasura. https://hasura.io/learn/graphql/backend-stack/languages/dotnet/.
+* Hasura use cases overview | Hasura GraphQL Docs. https://hasura.io/docs/[2](https://hasura.io/blog/getting-started-with-hot-chocolate-dot-net-graphql-server-and-hasura-remote-schema).0/getting-started/use-case/overview/.
+* (https://www.codedaily.io/tutorials/Why-You-Should-Use-Hasura)) Why You Should Use Hasura - Code Daily. https://www.codedaily.io/tutorials/Why-You-Should-Use-Hasura.
+* (https://www.restack.io/docs/hasura-knowledge-hasura-explained)) Hasura explained - Instant GraphQL APIs — Restack. https://www.restack.io/docs/hasura-knowledge-hasura-explained.
+* (https://hasura.io/learn/graphql/hasura-v3/introduction/)) Course Introduction | Hasura v3 Tutorial. https://hasura.io/learn/graphql/hasura-v3/introduction/.
+* Hasura: Building Scalable and Real-Time Applications - An Extensive .... https://dev.to/sebiweise/hasura-building-scalable-and-real-time-applications-an-extensive-guide-7b5.
+* Prisma [2](https://www.restack.io/docs/hasura-knowledge-hasura-explained) vs Hasura vs something else? : r/graphql - Reddit. https://www.reddit.com/r/graphql/comments/nc7nh8/prisma_2_vs_hasura_vs_something_else/.
+* https://github.com/dosco/graphjin/wiki/Guide-to-GraphQL.
+* https://github.com/dosco/graphjin.
