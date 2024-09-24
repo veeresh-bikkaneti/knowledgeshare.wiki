@@ -176,9 +176,9 @@ This setup ensures that your Express.js server is automatically started as a pre
 This configuration allows your Express.js server to start automatically when your C# application runs, making it easy to integrate both environments.
 
 Source: 
-(1) github.com. https://github.com/BioBoost/docker-course-for-linux/tree/4763fea0f8316ffc4199e8ce937d4c6a16ee3cae/05_building_images%2Freadme.md.
-(2) github.com. https://github.com/madhur-jajoo/node_examples/tree/e25662a1738bd38a19ecd05ba0868b7e30c1cc2d/basic_express_app%2Findex.js.
-(3) github.com. https://github.com/aws-containers/apprunnerworkshop/tree/033cef31f37577671783495f5ff23005db064e8c/content%2Fgetting-started%2Fgithub%2Frepo%2F_index.md.
-(4) github.com. https://github.com/roman-g/test-runner/tree/84d8cd532c5265afea7084dbe46c086151fc0e61/TestSolution%2FTestAgent%2FTestAgentActor.cs.
+* github.com. https://github.com/BioBoost/docker-course-for-linux/tree/4763fea0f8316ffc4199e8ce937d4c6a16ee3cae/05_building_images%2Freadme.md.
+* github.com. https://github.com/madhur-jajoo/node_examples/tree/e25662a1738bd38a19ecd05ba0868b7e30c1cc2d/basic_express_app%2Findex.js.
+* github.com. https://github.com/aws-containers/apprunnerworkshop/tree/033cef31f37577671783495f5ff23005db064e8c/content%2Fgetting-started%2Fgithub%2Frepo%2F_index.md.
+* github.com. https://github.com/roman-g/test-runner/tree/84d8cd532c5265afea7084dbe46c086151fc0e61/TestSolution%2FTestAgent%2FTestAgentActor.cs.
 
 ***
