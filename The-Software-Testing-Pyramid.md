@@ -1,3 +1,7 @@
+- [**Breakdown of the Testing Pyramid and how to implement**](#heres-a-breakdown-of-the-testing-pyramid-and-how-to-implement-it)
+  - [**Implementation**](#by-implementing-this-pyramid-approach-ive-seen)
+
+
 **The Testing Pyramid: A Developer's Secret Weapon 🏗️**
 
 Ever felt overwhelmed by the sheer complexity of software testing? 😵‍💫 You're not alone. As developers, we often struggle to balance thorough testing with tight deadlines and limited resources. ⏳
@@ -6,7 +10,7 @@ Traditional approaches often lead to a chaotic mix of unit tests and manual chec
 
 My "aha" moment came when I discovered the **Testing Pyramid** concept. 💡 This game-changing framework revolutionized how I approach software quality assurance. 🚀
 
-### **Here's a breakdown of the Testing Pyramid and how to implement it:**
+# **Here's a breakdown of the Testing Pyramid and how to implement it:**
 
 1. **Unit Tests (Base)**: Focus on individual functions and methods. Aim for high code coverage. 🧩
    - **Example**: In a banking app, unit tests can verify that the interest calculation function works correctly for various input values.
@@ -33,7 +37,7 @@ My "aha" moment came when I discovered the **Testing Pyramid** concept. 💡 Thi
    - **Quote**: "Exploratory testing is all about discovery, investigation, and learning." – Cem Kaner
    - **Quote**: "Testing is not responsible for the bugs inserted into software any more than the sun is responsible for creating dust in the air." – Anonymous
 
-### **By implementing this pyramid approach, I've seen:**
+## **By implementing this pyramid approach, I've seen:**
 
 - **50% reduction in production bugs** 🐞
 - **30% faster release cycles** ⏩
