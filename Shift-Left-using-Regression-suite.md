@@ -1,3 +1,14 @@
+- [Shift Left using Regression suite](#shift-left-using-regression-suite)
+  - [Introduction](#introduction)
+  - [Benefits of Shift Left with Early Regression Testing](#benefits-of-shift-left-with-early-regression-testing)
+  - [Approach](#approach)
+    - [Step-by-Step Guide](#step-by-step-guide)
+    - [Explanation](#explanation)
+    - [How to Run](#how-to-run)
+    - [Summary](#summary)
+    - [Step-by-Step Guide to Configure Express.js](#step-by-step-guide-to-configure-expressjs)
+  - [Summary](#summary-1)
+
 # Shift Left using Regression suite
 
 Incorporate the **regression suite** developed for **Quality Control** (QC) to ensure **Quality Assurance** (QA) by embedding it early in the development cycle when creating or adding new features to an existing product.
@@ -156,7 +167,7 @@ This setup ensures that your Express.js server is automatically started as a pre
 4. **Run the C# Application**:
    When you run your C# application, it will automatically start the Express.js server if the environment is set to "Development".
 
-### Summary
+## Summary
 
 - **Node.js and Express.js Installation**: Ensure Node.js is installed and set up a new Express.js project.
 - **Express.js Server Setup**: Create a basic Express.js server in `server.js`.
