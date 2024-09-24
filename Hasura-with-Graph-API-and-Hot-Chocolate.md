@@ -37,7 +37,7 @@ Imagine you are building a movie database application. You want to query data fr
 Choosing between Hasura and Apollo depends on your specific needs and project requirements. If you need a quick, real-time, and database-integrated solution, Hasura is a great choice. If you require more customization and flexibility, Apollo might be more suitable.
 
 
-Source: Conversation with Copilot, 9/24/2024
+Source:
 ([1](https://hasura.io/blog/getting-started-with-hot-chocolate-dot-net-graphql-server-and-hasura-remote-schema)) Getting Started with Hot Chocolate .NET GraphQL Server - Hasura. https://hasura.io/blog/getting-started-with-hot-chocolate-dot-net-graphql-server-and-hasura-remote-schema.
 ([2](https://hasura.io/blog/hasura-vs-apollo-comparing-graphql-platforms)) Hasura vs Apollo: Comparing GraphQL Platforms (2024). https://hasura.io/blog/hasura-vs-apollo-comparing-graphql-platforms.
 ([3](https://stackshare.io/stackups/apollo-vs-hasura)) Apollo vs Hasura | What are the differences? - StackShare. https://stackshare.io/stackups/apollo-vs-hasura.
