@@ -88,13 +88,11 @@ Combining Hasura, GraphQL, and Hot Chocolate can lead to powerful and efficient 
 3. **Integrate with Hasura**: Use Hasura's Remote Schema feature to integrate Hot Chocolate endpoints into the unified API¹.
 4. **Leverage Real-time Capabilities**: Use Hasura's subscriptions to enable real-time updates in your application³.
 
-Would you like more details on any specific use case or how to set up these tools?
-
-¹: [Getting Started with Hot Chocolate .NET GraphQL Server - Hasura](https://hasura.io/blog/getting-started-with-hot-chocolate-dot-net-graphql-server-and-hasura-remote-schema)
-²: [GraphQL Server with .NET (dotnet) | Backend Tutorial - Hasura](https://hasura.io/learn/graphql/backend-stack/languages/dotnet/)
-³: [Hasura: Open-Source Real-Time GraphQL API Engine for Developers](https://byuroscope.com/hasura/)
 
 Source: 
+* [Getting Started with Hot Chocolate .NET GraphQL Server - Hasura](https://hasura.io/blog/getting-started-with-hot-chocolate-dot-net-graphql-server-and-hasura-remote-schema)
+* [GraphQL Server with .NET (dotnet) | Backend Tutorial - Hasura](https://hasura.io/learn/graphql/backend-stack/languages/dotnet/)
+* [Hasura: Open-Source Real-Time GraphQL API Engine for Developers](https://byuroscope.com/hasura/)
 * (https://hasura.io/blog/getting-started-with-hot-chocolate-dot-net-graphql-server-and-hasura-remote-schema)4/2024
 * Hasura: Open-Source Real-Time GraphQL API Engine for Developers. https://byuroscope.com/hasura/.
 * Getting Started with Hot Chocolate .NET GraphQL Server - Hasura. https://hasura.io/blog/getting-started-with-hot-chocolate-dot-net-graphql-server-and-hasura-remote-schema.
