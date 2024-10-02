@@ -3,9 +3,10 @@
 ### Contract in Contract Testing
 <div style="float: left; margin-right: 10px;">
     <a href="https://docs.pact.io/">
-        <img src="https://github.com/user-attachments/assets/02e233ab-0c99-418a-8c54-725bf57470c8" alt="image" width="200"/>
+        <img src="https://github.com/user-attachments/assets/13a272a2-4b28-40fb-bf43-bbe760ee4120" alt="image" width="1000"/>
     </a>
 </div>
+
 
 
 In the context of contract testing, a **contract** is a formal agreement that specifies how two services (a consumer and a provider) will interact. This contract includes details like:
@@ -63,6 +64,14 @@ sequenceDiagram
 
 ## Contract Details
 1. The **Contract** provides details to both **Service A** and **Service B**.
+
+
+<div style="float: left; margin-right: 10px;">
+    <a href="https://docs.pact.io/">
+        <img src="https://github.com/user-attachments/assets/1650a47d-2448-472f-999f-965a1987385c" alt="image" width="1000"/>
+    </a>
+</div>
+
 
 ### Summary
 - **Mock Servers**: Simulate the provider for the consumer's benefit.
