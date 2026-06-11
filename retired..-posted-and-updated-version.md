@@ -1,3 +1,4 @@
+#Engineering Resilient Automation: A Plain‐Language Deep Dive into Browser Internals
 *Unlocking Test Reliability: Understanding how your automation framework communicates with the browser and why that dialogue is the key to eliminating flakiness.*
 
 ---
