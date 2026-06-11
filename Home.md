@@ -17,7 +17,7 @@ Welcome to the comprehensive guide for developing Selenium tests using .NET! Whe
 - [Comparing BDD, ATDD, and TDD: Key Differences and Complementary Strengths](https://github.com/veeresh-bikkaneti/knowledgeshare/wiki/Comparing-BDD,-ATDD,-and-TDD:-Key-Differences-and-Complementary-Strengths-%F0%9F%9A%80)
 - [General Microsoft Playwright flow](https://github.com/veeresh-bikkaneti/knowledgeshare/wiki/General-Ideas)
 - [GraphAPI vs GraphQL](https://github.com/veeresh-bikkaneti/knowledgeshare/wiki/Graph-API-vs-GraphQL)
-- [Hasura with Graph API and Hot Chocolate] (https://github.com/veeresh-bikkaneti/knowledgeshare/wiki/Hasura-with-Graph-API-and-Hot-Chocolate)
+- [Hasura with Graph API and Hot Chocolate](https://github.com/veeresh-bikkaneti/knowledgeshare/wiki/Hasura-with-Graph-API-and-Hot-Chocolate)
 - [Mastering GraphQL: Key Concepts and Best Practices for Modern APIs](https://github.com/veeresh-bikkaneti/knowledgeshare/wiki/Mastering-GraphQL:-Key-Concepts-and-Best-Practices-for-Modern-APIs)
 - [Modernizing Your Skills: Embracing GraphQL for Efficient Data Management](https://github.com/veeresh-bikkaneti/knowledgeshare/wiki/Modernizing-Your-Skills:-Embracing-GraphQL-for-Efficient-Data-Management)
 - [Shift Left using Regression suite](https://github.com/veeresh-bikkaneti/knowledgeshare/wiki/Shift-Left-using-Regression-suite)
